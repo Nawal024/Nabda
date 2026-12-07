@@ -1,0 +1,132 @@
+.place .cam {
+  position: relative;
+  height: 300px;
+  border-radius: 20px;
+  background: #0f1218;
+  overflow: hidden;
+  margin-top: 14px;
+}
+.place .cam .tag {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: var(--soft);
+  white-space: nowrap;
+  z-index: 2;
+}
+.place .cam-msg {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 24px;
+  color: var(--soft);
+  font-size: 13.5px;
+  z-index: 2;
+}
+.place .cor {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border: 3px solid var(--beat);
+  opacity: 0.25;
+  transition: 0.3s;
+  z-index: 2;
+}
+.place .cam.ok .cor {
+  opacity: 1;
+}
+.place .cor.a {
+  top: 14px;
+  right: 14px;
+  border-left: 0;
+  border-bottom: 0;
+  border-radius: 0 10px 0 0;
+}
+.place .cor.b {
+  top: 14px;
+  left: 14px;
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: 10px 0 0 0;
+}
+.place .cor.c {
+  bottom: 14px;
+  right: 14px;
+  border-left: 0;
+  border-top: 0;
+  border-radius: 0 0 10px 0;
+}
+.place .cor.d {
+  bottom: 14px;
+  left: 14px;
+  border-right: 0;
+  border-top: 0;
+  border-radius: 0 0 0 10px;
+}
+.place .checks {
+  margin-top: 10px;
+}
+.place .chk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  color: var(--mut);
+  transition: 0.3s;
+}
+.place .chk i {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--s2);
+  display: grid;
+  place-items: center;
+  font-style: normal;
+  font-size: 12px;
+}
+.place .chk.ok {
+  color: var(--ivory);
+}
+.place .chk.ok i {
+  background: rgba(34, 227, 160, 0.16);
+  color: var(--beat);
+}
+.place .go3 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(34, 227, 160, 0.1);
+  opacity: 0.35;
+  transition: 0.3s;
+}
+.place .go3.on {
+  opacity: 1;
+}
+.place .go3 .n {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2.5px solid var(--beat);
+  display: grid;
+  place-items: center;
+  font: 700 20px var(--font-display);
+  color: var(--beat);
+  flex: none;
+}
+.place .go3-title {
+  color: var(--beat);
+}
+.place .go3 small {
+  display: block;
+  color: var(--mut);
+  font-size: 12.5px;
+}

@@ -1,0 +1,26 @@
+/*
+ * هوية نبضة — رموز التصميم
+ * ليل: الأرضية · نبض: للطوارئ فقط · إيقاع: الصحيح · تنبيه: التصحيح · تدريب: وضع التدريب
+ * Readex Pro للأرقام والعناوين · IBM Plex Sans Arabic للنصوص
+ */
+:root {
+  color-scheme: dark;
+  --night: #0b0d12;
+  --s1: #14171f;
+  --s2: #1c2029;
+  --line: #272c37;
+  --pulse: #ff4a3a;
+  --beat: #22e3a0;
+  --warn: #ffb547;
+  --train: #6c8cff;
+  --ivory: #f4f1ec;
+  --mut: #8c919d;
+  --soft: #cfd2d8;
+  --beat-ms: 545ms; /* 110 ضغطة/د */
+
+  --font-display: 'Readex Pro', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-text: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}

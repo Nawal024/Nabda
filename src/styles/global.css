@@ -1,0 +1,101 @@
+@import './tokens.css';
+@import './components.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--night);
+  color: var(--ivory);
+  font: 15px/1.55 var(--font-text);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--ivory);
+  outline-offset: 3px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.rx {
+  font-family: var(--font-display);
+}
+
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ── إطار التطبيق: ملء الشاشة على الجوال، وإطار جوال على الشاشات الكبيرة (للعرض) ── */
+.app {
+  position: relative;
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100svh;
+  background: var(--night);
+}
+
+@media (min-width: 640px) {
+  body {
+    display: grid;
+    place-items: center;
+    min-height: 100svh;
+    background: radial-gradient(circle at 50% 0%, #161a24, var(--night) 70%);
+  }
+  .app {
+    width: 390px;
+    height: min(844px, calc(100svh - 48px));
+    min-height: 0;
+    border-radius: 44px;
+    overflow: hidden auto;
+    box-shadow:
+      0 0 0 10px #05060a,
+      0 0 0 11.5px #2a2f3a,
+      0 40px 90px rgba(0, 0, 0, 0.6);
+    scrollbar-width: none;
+  }
+  .app .sc {
+    min-height: 100%;
+  }
+}

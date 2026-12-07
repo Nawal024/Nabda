@@ -1,0 +1,89 @@
+.call-sc .callc {
+  text-align: center;
+  padding: 26px 0 18px;
+}
+.call-sc .ph {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  display: grid;
+  place-items: center;
+  background: var(--beat);
+  color: #06140e;
+  position: relative;
+}
+.call-sc .ph::after {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  border: 2px solid var(--beat);
+  opacity: 0.4;
+  animation: ring 1.6s infinite;
+}
+.call-sc .callc .n {
+  font: 700 24px var(--font-display);
+}
+.call-sc .callc .t {
+  font: 500 14px var(--font-display);
+  color: var(--mut);
+}
+.call-sc .call-btn {
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.call-sc .row2 {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border-radius: 18px;
+  margin-bottom: 10px;
+  text-align: start;
+  width: 100%;
+}
+.call-sc .row2 .ic {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  font: 700 15px var(--font-display);
+}
+.call-sc .row2 small {
+  display: block;
+  color: var(--mut);
+  font-size: 12.5px;
+}
+.call-sc .row2.warn {
+  background: rgba(255, 181, 71, 0.1);
+}
+.call-sc .row2.warn .ic {
+  background: var(--warn);
+  color: #1a1205;
+}
+.call-sc .row2.warn b {
+  color: var(--warn);
+}
+.call-sc .row2.loc {
+  background: var(--s1);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.call-sc .row2.loc .ic {
+  background: rgba(255, 74, 58, 0.14);
+  color: var(--pulse);
+}
+.call-sc .row2.loc.ready {
+  box-shadow: none;
+}
+.call-sc .row2.loc.ready .ic {
+  background: rgba(34, 227, 160, 0.14);
+  color: var(--beat);
+}
+.call-sc .call-hint {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 12px;
+}

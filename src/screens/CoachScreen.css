@@ -1,0 +1,156 @@
+.coach .meter {
+  background: var(--s1);
+  border-radius: 24px;
+  padding: 18px 18px 14px;
+  text-align: center;
+}
+.coach .bpm {
+  font: 700 92px/0.95 var(--font-display);
+  color: var(--warn);
+  transition: color 0.2s;
+  text-shadow: 0 0 40px currentColor;
+}
+.coach .bpm.ok {
+  color: var(--beat);
+}
+.coach .bpm.bad {
+  color: var(--pulse);
+}
+.coach .unit {
+  color: var(--mut);
+  font-size: 12.5px;
+}
+.coach .rng {
+  position: relative;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--s2);
+  margin: 16px 6px 4px;
+  direction: ltr;
+}
+.coach .rng .z {
+  position: absolute;
+  left: 33.3%;
+  width: 33.3%;
+  top: 0;
+  bottom: 0;
+  background: rgba(34, 227, 160, 0.45);
+  border-radius: 3px;
+}
+.coach .rng .m {
+  position: absolute;
+  top: -6px;
+  width: 8px;
+  height: 22px;
+  border-radius: 4px;
+  background: var(--warn);
+  transform: translateX(-50%);
+  transition:
+    left 0.3s,
+    background 0.2s;
+}
+.coach .rng .m.ok {
+  background: var(--beat);
+}
+.coach .rng .m.bad {
+  background: var(--pulse);
+}
+.coach .ticks {
+  display: flex;
+  justify-content: space-between;
+  font: 500 11px var(--font-display);
+  color: var(--mut);
+  direction: ltr;
+  padding: 0 2px;
+}
+.coach .cue {
+  margin-top: 12px;
+  height: 50px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font: 600 18px var(--font-display);
+  background: rgba(255, 181, 71, 0.14);
+  color: var(--warn);
+  transition: 0.2s;
+}
+.coach .cue.ok {
+  background: rgba(34, 227, 160, 0.12);
+  color: var(--beat);
+}
+.coach .cue.bad {
+  background: rgba(255, 74, 58, 0.14);
+  color: var(--pulse);
+}
+
+.coach .pad {
+  flex: 1;
+  position: relative;
+  min-height: 200px;
+  margin: 10px -20px;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.coach .pad svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.coach .pad .tip {
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 11.5px;
+  color: var(--mut);
+}
+.coach .cam-pad {
+  margin: 10px 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #0f1218;
+  cursor: default;
+  box-shadow: inset 0 0 0 2px transparent;
+  transition: box-shadow 0.1s;
+}
+.coach .cam-pad.push {
+  box-shadow: inset 0 0 0 3px var(--pulse);
+}
+
+.coach .end {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+.coach .end i {
+  position: absolute;
+  inset: 0;
+  background: var(--pulse);
+  transform: scaleX(0);
+  transform-origin: right;
+  opacity: 0.35;
+}
+.coach .end.hold i {
+  transform: scaleX(1);
+  transition: transform 0.9s linear;
+}
+.coach .end span {
+  position: relative;
+}
+.coach .end small {
+  display: block;
+  color: var(--mut);
+  font-size: 11px;
+}
+.coach .end b {
+  font-size: 18px;
+}

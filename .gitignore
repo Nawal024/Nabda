@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+*.local
+.DS_Store
+# تُولَّد تلقائيًا بعد npm install (scripts/setup-assets.mjs)
+public/mediapipe
+public/models

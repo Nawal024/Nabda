@@ -1,0 +1,93 @@
+.breathing .br {
+  height: 190px;
+  position: relative;
+  overflow: hidden;
+}
+.breathing .cd {
+  position: absolute;
+  top: 16px;
+  inset-inline-start: 16px;
+  width: 66px;
+  height: 66px;
+}
+.breathing .cd svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.breathing .cd b {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: 700 22px var(--font-display);
+  line-height: 1;
+}
+.breathing .chest {
+  position: absolute;
+  bottom: 34px;
+  left: 30px;
+  right: 80px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--s2);
+  animation: breathe 3.6s infinite ease-in-out;
+  transform-origin: bottom;
+}
+.breathing .head {
+  position: absolute;
+  bottom: 36px;
+  right: 26px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--s2);
+}
+@keyframes breathe {
+  50% {
+    transform: scaleY(1.08);
+  }
+}
+.breathing .breathing-title {
+  margin-top: 22px;
+}
+.breathing .say {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--s1);
+  color: var(--soft);
+  font-size: 13.5px;
+  margin-top: 14px;
+}
+.breathing .wave {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+.breathing .wave i {
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--ivory);
+  animation: wv 0.9s infinite;
+}
+.breathing .wave i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.breathing .wave i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.breathing .wave i:nth-child(4) {
+  animation-delay: 0.45s;
+}
+@keyframes wv {
+  50% {
+    height: 5px;
+  }
+}
+.breathing .breathing-alt {
+  margin-top: 10px;
+}
